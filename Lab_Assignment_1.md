@@ -1,20 +1,24 @@
 **Submitted by**
+
 **Member 1 :Sai Sree Nikitha Pateel**
+
 **Class ID :39**
+
 **Member 2: Vineeth Dudipalli**
+
 **Class ID: 11**
 
 **Team : 3-2 **
 --------------------------------------------------------------
-Mashup Application
+### Mashup Application
 
-Objective:
+### Objective:
 
 The main purpose of this is to create a web application that lets user an option to login with the social logins (Facebook, Google, etc.) by using 0Auth2.0. Application also includes a client-side mashup using webservices like Watson text to speech API and Knowledge search API.
 
 Layout for the mashup application is built by using HTML, Bootstrap, CSS, Angular-JS.
 
-1.Creating Main, Login, Register, Home pages.
+Creating Main, Login, Register, Home pages.
 
 Main page: This is the main page for the mashup application for which user can able to login /register to the application. 
 
