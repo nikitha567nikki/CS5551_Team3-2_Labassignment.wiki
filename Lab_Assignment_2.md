@@ -33,6 +33,7 @@ Face Recognition:
 ![](https://github.com/NikithaPateel/CS5551_Team3-2_Labassignment/blob/master/Facedetection.JPG)
 
 Camera:
+
 ![](https://github.com/NikithaPateel/CS5551_Team3-2_Labassignment/blob/master/camera.JPG)
 
 ![](https://github.com/NikithaPateel/CS5551_Team3-2_Labassignment/blob/master/cam.JPG)
