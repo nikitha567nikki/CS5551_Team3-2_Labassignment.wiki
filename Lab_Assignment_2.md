@@ -52,3 +52,5 @@ Install the karma and jasmine modules using npm
 Now create karma.conf JS file using npm
 Add the files of JS,ionic,ngcordova, javascript controllers and test cases into the karma config file
 Test cases are executed through the karma.conf.js file and results are executed in the console
+
+Video Link: https://www.youtube.com/watch?v=8z1ZDoSWQFk&feature=youtu.be
