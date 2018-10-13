@@ -16,9 +16,26 @@ Objective:Android Application with Login/Register, Media Futures and API's
 Create a new Application in Android
 Create an Home Activity that shows the screen with Login/Register button using Firebase Real time storage.
 
+Login Page:
 
+![](https://github.com/NikithaPateel/CS5551_Team3-2_Labassignment/blob/master/Firebase_Home.JPG)
 
+Fire base_Authentication:
 
+![](https://github.com/NikithaPateel/CS5551_Team3-2_Labassignment/blob/master/Firebase_login.JPG)
+
+Fire base Storage:
+
+![](https://github.com/NikithaPateel/CS5551_Team3-2_Labassignment/blob/master/firebase_auth.JPG)
+
+Face Recognition:
+
+![](https://github.com/NikithaPateel/CS5551_Team3-2_Labassignment/blob/master/Facedetection.JPG)
+
+Camera:
+![](https://github.com/NikithaPateel/CS5551_Team3-2_Labassignment/blob/master/camera.JPG)
+
+![](https://github.com/NikithaPateel/CS5551_Team3-2_Labassignment/blob/master/cam.JPG)
 
 Ionic Application
 
